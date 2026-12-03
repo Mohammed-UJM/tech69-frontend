@@ -2,8 +2,8 @@
 
 // Boutons Appeler / WhatsApp / Itinéraire.
 // Chaque clic envoie un événement Google (gtag) pour le suivi Google Ads.
-// Pour compter une conversion Google Ads : décommenter la ligne "conversion" et remplacer
-// ADS_CONVERSION_LABEL par l'étiquette créée dans Google Ads (Objectifs > Conversions > Site web).
+// Les clics sur Appeler et WhatsApp comptent comme conversion Google Ads
+// « Annonce Appel Direct » (Lead par téléphone). L'itinéraire n'est pas compté.
 
 const TEL = "+33783963279";
 const WA =
@@ -14,7 +14,13 @@ const MAP =
 export function track(name: string, page: string) {
   if (typeof globalThis.gtag === "function") {
     globalThis.gtag("event", name, { page });
-    // globalThis.gtag("event", "conversion", { send_to: "AW-11297926408/ADS_CONVERSION_LABEL" });
+    if (name === "click_call" || name === "click_whatsapp") {
+      globalThis.gtag("event", "conversion", {
+        send_to: "AW-11297926408/K9D-CL7mnsQdEIjaoosq",
+        value: 1.0,
+        currency: "USD",
+      });
+    }
   }
 }
 
