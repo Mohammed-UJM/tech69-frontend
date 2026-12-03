@@ -105,7 +105,7 @@ export const smartphones: Product[] = [
     brand: "Apple",
     model: "Iphone 13",
     name: "Iphone 13 128Go en excellent état",
-    price: 279,
+    price: 269,
     storage: "128 Go",
     condition: "Excellent état",
     description:
@@ -201,7 +201,7 @@ export const smartphones: Product[] = [
     brand: "Apple",
     model: "Iphone 15",
     name: "Iphone 15 128Go en excellent état",
-    price: 399,
+    price: 429,
     storage: "128 Go",
     condition: "Excellent état",
     description:
