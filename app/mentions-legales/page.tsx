@@ -70,7 +70,7 @@ export default function MentionsLegalesPage() {
               </p>
 
               <p>
-                <strong>Adresse e-mail :</strong> contact@tech69.fr
+                <strong>Adresse e-mail :</strong> tech69.fr@gmail.com
               </p>
             </div>
           </div>
