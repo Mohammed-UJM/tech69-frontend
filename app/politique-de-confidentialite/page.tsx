@@ -75,7 +75,7 @@ export default function PolitiqueConfidentialitePage() {
               l’atelier Tech69.
             </p>
 
-            <p>📧 contact@tech69.fr</p>
+            <p>📧 tech69.fr@gmail.com</p>
           </div>
         </div>
 
@@ -100,7 +100,7 @@ export default function PolitiqueConfidentialitePage() {
               Pour toute question relative à la protection des données, vous
               pouvez nous contacter à :
               <br />
-              <strong>contact@tech69.fr</strong>
+              <strong>tech69.fr@gmail.com</strong>
             </p>
           </div>
         </div>
