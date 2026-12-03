@@ -47,9 +47,9 @@ const faq: [string, string][] = [
   ],
 ];
 
-const jsonLd = {
-  "@context": "https://schema.org",
+const business = {
   "@type": "LocalBusiness",
+  "@id": "https://www.tech-69.fr/#tech69",
   name: "Tech69",
   url: "https://www.tech-69.fr/reparation-ps5-lyon",
   telephone: "+33783963279",
@@ -79,6 +79,37 @@ const jsonLd = {
     ratingValue: "4.8",
     reviewCount: "530",
   },
+};
+
+// Données lues par Google : la boutique, le service PS5 avec son prix
+// de départ (79 €) et la FAQ de la page.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    business,
+    {
+      "@type": "Service",
+      name: "Réparation port HDMI PS5",
+      serviceType: "Réparation de console PS5",
+      url: "https://www.tech-69.fr/reparation-ps5-lyon",
+      provider: { "@id": "https://www.tech-69.fr/#tech69" },
+      areaServed: { "@type": "City", name: "Lyon" },
+      offers: {
+        "@type": "Offer",
+        price: "79.00",
+        priceCurrency: "EUR",
+        description: "À partir de 79 €, prix confirmé après diagnostic",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faq.map(([q, a]) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a },
+      })),
+    },
+  ],
 };
 
 export default function ReparationPs5Lyon() {
