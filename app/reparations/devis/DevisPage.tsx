@@ -63,6 +63,10 @@ export default function DevisPage() {
       globalThis.gtag?.("event", "conversion", {
         send_to: "AW-17909751880/5nd-CP25r_YbEMjAhNxC",
       });
+      // Conversion « Demande de devis » du compte Google Ads Tech69 (balise du site)
+      globalThis.gtag?.("event", "conversion", {
+        send_to: "AW-11297926408/Kgt-CLT6pMQdEIjaoosq",
+      });
     }
   }, [loading]);
 
