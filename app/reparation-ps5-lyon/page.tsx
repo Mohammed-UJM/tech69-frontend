@@ -102,6 +102,24 @@ const jsonLd = {
       },
     },
     {
+      // Fiche « produit » : permet à Google d'afficher « 79,00 € » sous le
+      // résultat, comme chez les concurrents.
+      "@type": "Product",
+      name: "Réparation port HDMI PS5 à Lyon",
+      description:
+        "Réparation ou remplacement du port HDMI de la PS5 en boutique à Vaise (Lyon 9), dans la journée, 6 mois de garantie.",
+      image: photos.map((p) => `https://www.tech-69.fr${p.src}`),
+      brand: { "@type": "Brand", name: "Tech69" },
+      offers: {
+        "@type": "Offer",
+        price: "79.00",
+        priceCurrency: "EUR",
+        availability: "https://schema.org/InStock",
+        url: "https://www.tech-69.fr/reparation-ps5-lyon",
+        seller: { "@id": "https://www.tech-69.fr/#tech69" },
+      },
+    },
+    {
       "@type": "FAQPage",
       mainEntity: faq.map(([q, a]) => ({
         "@type": "Question",
