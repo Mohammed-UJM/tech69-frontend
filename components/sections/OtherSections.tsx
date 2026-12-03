@@ -71,8 +71,8 @@ export default function HomeSections() {
             <p className="text-gray-600">Appareils réparés avec succès</p>
           </div>
           <div className="p-6 rounded-xl border border-gray-200 shadow hover:shadow-lg transition">
-            <h3 className="text-4xl font-bold text-primary mb-2">10 ans</h3>
-            <p className="text-gray-600">D’expérience en réparation</p>
+            <h3 className="text-4xl font-bold text-primary mb-2">4,8/5</h3>
+            <p className="text-gray-600">530 avis Google</p>
           </div>
           <div className="p-6 rounded-xl border border-gray-200 shadow hover:shadow-lg transition">
             <h3 className="text-4xl font-bold text-primary mb-2">99%</h3>

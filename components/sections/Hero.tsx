@@ -1,8 +1,9 @@
 import Image from "next/image";
+import ContactButtons from "@/components/ContactButtons";
 
 export default function Hero() {
   return (
-    <section className="relative w-full h-96 md:h-[500px] flex items-center justify-center bg-gray-100 overflow-hidden">
+    <section className="relative w-full min-h-[460px] md:min-h-[520px] flex items-center justify-center bg-gray-100 overflow-hidden">
       {/* Bande d’images */}
       <div className="absolute inset-0 w-full h-full">
         <Image
@@ -12,17 +13,28 @@ export default function Hero() {
           height={600}
           className="w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/25"></div>{" "}
+        <div className="absolute inset-0 bg-black/45"></div>{" "}
         {/* Overlay pour lisibilité */}
       </div>
 
       {/* Texte Hero */}
-      <div className="relative z-10 text-center px-4">
-        <h1 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-          Réparation rapide de vos appareils
+      <div className="relative z-10 text-center px-4 py-10">
+        <h1 className="text-3xl md:text-5xl font-bold mb-4 text-white">
+          Réparation de téléphones, consoles et ordinateurs à Lyon 9 (Vaise)
         </h1>
-        <p className="text-white text-lg max-w-2xl mx-auto mb-8">
-          Smartphones, tablettes et ordinateurs
+        <p className="text-white text-lg max-w-2xl mx-auto mb-6">
+          Appelez pour prendre rendez-vous : réparation dans la journée,
+          6 mois de garantie.
+        </p>
+
+        <ContactButtons page="accueil" />
+
+        <p className="text-white/90 text-sm max-w-2xl mx-auto mt-6">
+          7 Grande Rue de Vaise, 69009 Lyon · Lun-Ven 9h-19h30 · Sam 10h-19h30 ·
+          Dimanche fermé
+        </p>
+        <p className="text-white font-semibold mt-2">
+          4,8/5 sur 530 avis Google
         </p>
       </div>
     </section>
