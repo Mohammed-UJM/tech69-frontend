@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ContactButtons from "@/components/ContactButtons";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -28,6 +29,7 @@ export default function Hero() {
         </p>
 
         <ContactButtons page="accueil" />
+        <p className="mt-4"><Link href="/reparation-ps5-lyon" className="text-white underline font-semibold">Réparation PS5 (port HDMI) à partir de 79 €</Link></p>
 
         <p className="text-white/90 text-sm max-w-2xl mx-auto mt-6">
           7 Grande Rue de Vaise, 69009 Lyon · Lun-Ven 9h-19h30 · Sam 10h-19h30 ·
