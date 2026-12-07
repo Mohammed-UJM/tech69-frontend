@@ -5,6 +5,6 @@
       "has": [{ "type": "host", "value": "tech69.fr" }],
       "destination": "https://www.tech-69.fr/:path*",
       "permanent": true
-    }
+    }, { "source": "/:path*", "has": [{ "type": "host", "value": "www.tech69.fr" }], "destination": "https://www.tech-69.fr/:path*", "permanent": true }
   ]
 }
