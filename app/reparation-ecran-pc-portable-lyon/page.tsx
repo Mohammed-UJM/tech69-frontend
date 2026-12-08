@@ -17,7 +17,7 @@ const faq: [string, string][] = [
 ],
 [
 "Combien coûte un écran de MacBook Air ou MacBook Pro ?",
-"À partir de 249 €, pose comprise, pour les modèles 13 pouces. Les modèles 14, 15 et 16 pouces sont plus chers. Envoyez le numéro du modèle (il commence par A, sous le Mac) pour avoir le prix exact.",
+"Pose comprise : à partir de 249 € en 13 pouces, 349 € pour le MacBook Air 15 pouces, 449 € pour le MacBook Pro 14 pouces et 479 € pour le MacBook Pro 16 pouces. Envoyez le numéro du modèle (il commence par A, sous le Mac) pour avoir le prix exact.",
 ],
 [
 "Que dois-je indiquer pour avoir un prix ?",
@@ -112,11 +112,16 @@ reste noir : Tech69 examine votre ordinateur en boutique, à Vaise
 <h2 className="text-2xl font-bold text-secondary mb-2">
 Écran MacBook Air et MacBook Pro
 </h2>
-<p>
-Changement d&apos;écran à partir de 249 €, pose comprise, pour les
-MacBook Air et Pro 13 pouces. Les modèles 14, 15 et 16 pouces sont
-plus chers : le prix exact vous est annoncé selon le modèle.
+<p className="mb-2">
+Changement d&apos;écran, pose comprise. Le prix exact vous est
+annoncé selon le modèle.
 </p>
+<ul className="list-disc pl-6 space-y-1">
+<li>MacBook Air et Pro 13 pouces : à partir de 249 €</li>
+<li>MacBook Air 15 pouces : à partir de 349 €</li>
+<li>MacBook Pro 14 pouces : à partir de 449 €</li>
+<li>MacBook Pro 16 pouces : à partir de 479 €</li>
+</ul>
 </section>
 
 <section>
