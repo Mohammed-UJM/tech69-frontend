@@ -55,6 +55,8 @@ export default function Footer() {
                 Produits
               </Link>
             </li>
+<li><Link href="/pieces-detachees-iphone-lyon" className="hover:text-primary">Écrans iPhone</Link></li>
+<li><Link href="/reparation-ecran-pc-portable-lyon" className="hover:text-primary">Écrans PC portable et MacBook</Link></li>
 
             <li>
               <button
