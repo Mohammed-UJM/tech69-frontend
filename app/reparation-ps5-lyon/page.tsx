@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ContactButtons from "@/components/ContactButtons";
 
 export const metadata: Metadata = {
-  title: "Réparation PS5 à Lyon 9 : port HDMI, pas d'image | Tech69",
+  title: "Changement port HDMI PS5 à Lyon 9 : réparation | Tech69",
   description:
-    "Réparation PS5 en boutique à Vaise (Lyon 9) : port HDMI abîmé, pas d'image. À partir de 79 €, dans la journée, 6 mois de garantie. Appelez le 07 83 96 32 79.",
+    "Changement et réparation du port HDMI PS5 à Vaise (Lyon 9) : pas d'image, port abîmé. À partir de 79 €, dans la journée, 6 mois de garantie. Appelez le 07 83 96 32 79.",
   alternates: { canonical: "https://www.tech-69.fr/reparation-ps5-lyon" },
 };
 
@@ -135,7 +135,7 @@ export default function ReparationPs5Lyon() {
     <div className="w-full">
       <header className="bg-primary text-white py-10 px-4 text-center">
         <h1 className="text-3xl md:text-4xl font-bold mb-3 max-w-3xl mx-auto">
-          Réparation PS5 à Lyon 9 (Vaise) : port HDMI, pas d&apos;image
+          Changement port HDMI PS5 à Lyon 9 (Vaise) : réparation, pas d&apos;image
         </h1>
         <p className="text-lg mb-6 max-w-2xl mx-auto">
           Réparation HDMI PS5 à partir de 79 €, dans la journée. En boutique,
@@ -169,7 +169,7 @@ export default function ReparationPs5Lyon() {
           </h2>
           <ul className="list-disc pl-6 space-y-1">
             <li>Diagnostic de la console en boutique</li>
-            <li>Réparation ou remplacement du port HDMI</li>
+            <li>Changement (remplacement) ou réparation du port HDMI</li>
             <li>Nettoyage et pâte thermique neuve si la console chauffe</li>
             <li>Test complet avant de vous rendre la console</li>
             <li>Réparation dans la journée, sur rendez-vous</li>
