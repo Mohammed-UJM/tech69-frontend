@@ -29,8 +29,20 @@ export const smartphones: Product[] = [
     type: "smartphone",
     brand: "Apple",
     model: "Iphone SE",
-    name: "Iphone SE 2e gen 64Go en excellent état",
-    price: 129,
+    name: "Iphone SE 2e gen 64Go en excellent état - PROMO",
+    price: 99,
+    storage: "64 Go",
+    condition: "Excellent état",
+    description:
+      "100% fonctionnel (micro, haut-parleurs, Touch ID, appareil photo, réseau... tout fonctionne parfaitement)",
+  },
+  {
+    id: 24,
+    type: "smartphone",
+    brand: "Apple",
+    model: "Iphone SE",
+    name: "Iphone SE 3 (2022) 64Go en excellent état",
+    price: 139,
     storage: "64 Go",
     condition: "Excellent état",
     description:
