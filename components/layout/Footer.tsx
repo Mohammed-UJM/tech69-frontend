@@ -56,6 +56,9 @@ export default function Footer() {
               </Link>
             </li>
 <li><Link href="/pieces-detachees-iphone-lyon" className="hover:text-primary">Écrans iPhone</Link></li>
+<li><Link href="/reparation-telephone-lyon" className="hover:text-primary">Réparation iPhone et Samsung</Link></li>
+<li><Link href="/reparation-macbook-lyon" className="hover:text-primary">Réparation MacBook</Link></li>
+<li><Link href="/reparation-tablette-lyon" className="hover:text-primary">Réparation iPad et tablette</Link></li>
 <li><Link href="/reparation-pc-portable-lyon" className="hover:text-primary">Réparation PC portable</Link></li>
 <li><Link href="/reparation-ecran-pc-portable-lyon" className="hover:text-primary">Écrans PC portable et MacBook</Link></li>
 
