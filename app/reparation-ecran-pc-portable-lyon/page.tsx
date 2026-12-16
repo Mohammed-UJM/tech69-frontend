@@ -6,7 +6,7 @@ const url = "https://www.tech-69.fr/reparation-ecran-pc-portable-lyon";
 export const metadata: Metadata = {
 title: "Changement d'écran PC portable et MacBook à Lyon 9 | Tech69",
 description:
-"Écran de PC portable ou MacBook cassé ? Changement à Vaise (Lyon 9) : PC dès 79 €, MacBook Air et Pro dès 249 €. Appelez le 07 83 96 32 79.",
+"Écran de PC portable ou MacBook cassé ? Changement à Vaise (Lyon 9) : PC dès 79 €, MacBook Air et Pro dès 229 €. Appelez le 07 83 96 32 79.",
 alternates: { canonical: url },
 };
 
@@ -17,7 +17,7 @@ const faq: [string, string][] = [
 ],
 [
 "Combien coûte un écran de MacBook Air ou MacBook Pro ?",
-"Pose comprise : à partir de 249 € en 13 pouces, 349 € pour le MacBook Air 15 pouces, 449 € pour le MacBook Pro 14 pouces et 479 € pour le MacBook Pro 16 pouces. Envoyez le numéro du modèle (il commence par A, sous le Mac) pour avoir le prix exact.",
+"Pose comprise : à partir de 229 € en 13 pouces, 349 € pour le MacBook Air 15 pouces, 449 € pour le MacBook Pro 14 pouces et 479 € pour le MacBook Pro 16 pouces. Envoyez le numéro du modèle (il commence par A, sous le Mac) pour avoir le prix exact.",
 ],
 [
 "Que dois-je indiquer pour avoir un prix ?",
@@ -60,9 +60,9 @@ description: "PC portable : à partir de 79 €, pose comprise",
 },
 {
 "@type": "Offer",
-price: "249.00",
+price: "229.00",
 priceCurrency: "EUR",
-description: "MacBook Air et Pro : à partir de 249 €, pose comprise",
+description: "MacBook Air et Pro : à partir de 229 €, pose comprise",
 },
 ],
 },
@@ -85,7 +85,7 @@ return (
 Changement d&apos;écran PC portable et MacBook à Lyon 9 (Vaise)
 </h1>
 <p className="text-lg mb-6 max-w-2xl mx-auto">
-PC portable à partir de 79 €, MacBook Air et Pro à partir de 249 €,
+PC portable à partir de 79 €, MacBook Air et Pro à partir de 229 €,
 pose comprise. Prix annoncé avant l&apos;intervention.
 </p>
 <ContactButtons page="reparation-ecran-pc-portable-lyon" />
@@ -117,7 +117,7 @@ Changement d&apos;écran, pose comprise. Le prix exact vous est
 annoncé selon le modèle.
 </p>
 <ul className="list-disc pl-6 space-y-1">
-<li>MacBook Air et Pro 13 pouces : à partir de 249 €</li>
+<li>MacBook Air et Pro 13 pouces : à partir de 229 €</li>
 <li>MacBook Air 15 pouces : à partir de 349 €</li>
 <li>MacBook Pro 14 pouces : à partir de 449 €</li>
 <li>MacBook Pro 16 pouces : à partir de 479 €</li>

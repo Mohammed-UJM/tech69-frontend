@@ -21,7 +21,7 @@ const pannes: [string, string][] = [
 
 const faq: [string, string][] = [
   ["Combien ça coûte ?", "Le prix dépend de la panne et du modèle : nous vous l'annonçons avant toute intervention, vous êtes libre de refuser."],
-  ["Combien coûte un écran de MacBook ?", "Pose comprise, à partir de 249 € pour un MacBook Air ou Pro 13 pouces."],
+  ["Combien coûte un écran de MacBook ?", "Pose comprise, à partir de 229 € pour un MacBook Air ou Pro 13 pouces."],
   ["Que dois-je indiquer pour avoir un prix ?", "La marque et le modèle de l'appareil, ce qui se passe, et si possible une photo. Envoyez-les sur WhatsApp au 07 83 96 32 79."],
   ["Où se trouve la boutique ?", "Au 7 Grande Rue de Vaise, 69009 Lyon, du lundi au vendredi de 9h à 19h30 et le samedi de 10h à 19h30."],
 ];
