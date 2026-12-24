@@ -144,7 +144,7 @@ export default function DevisPage() {
         </div>
 
         <div className="flex justify-between text-green-600 font-bold">
-          <p>Bonus réparation</p>
+          <p>Remise</p>
           <p>-{bonus.toFixed(2)} €</p>
         </div>
 

@@ -485,7 +485,7 @@ export async function POST(request: Request) {
             color:#16a34a;
             font-weight:600;
           ">
-            Bonus réparation
+            Remise
           </td>
 
           <td style="
@@ -688,7 +688,7 @@ export async function POST(request: Request) {
             color:#16a34a;
             font-weight:600;
           ">
-            Bonus réparation
+            Remise
           </td>
 
           <td style="
