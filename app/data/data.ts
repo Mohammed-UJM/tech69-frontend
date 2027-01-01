@@ -23873,6 +23873,141 @@ export const devices: DeviceType[] = [
               },
             ],
           },
+          {
+            name: "Inspiron 15 (5567, 5568, 5570)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. WDX0R)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Vostro 5468 / 5568",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. WDX0R)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Latitude 3490 / 3590",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. WDX0R)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Latitude 5480 / 5490 / 5590",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. GJKNX)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Latitude 7480 / 7490",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. F3YGT)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
         ],
       },
 
@@ -23903,6 +24038,702 @@ export const devices: DeviceType[] = [
 
                 icon: "/icons/update.png",
 
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "15-ay / 15-ba",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HS04)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "15-bs / 15-bw",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. JC04)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "15-da / 15-db",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HT03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "14-cf / 14-cm",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HT03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "17-by",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HT03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "250 G4 / G5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HS04)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "250 G6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. JC04)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "250 G7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. HT03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "ProBook 450 G3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. RI04)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "EliteBook 840 G3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. CS03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "EliteBook 840 G5 / G6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. SS03XL)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+        ],
+      },
+
+      {
+        name: "Lenovo",
+
+        models: [
+          {
+            name: "IdeaPad 3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "V130",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. L17M2PB3)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "ThinkPad L480 / L490",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. L17C3P52)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "ThinkPad L14 / L15 (G1, G2)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. L17C3P52)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "ThinkPad T480s",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. L17L3P71)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "ThinkPad T490 / T14 (G1, G2)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. L18C3P71)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+        ],
+      },
+
+      {
+        name: "Asus",
+
+        models: [
+          {
+            name: "VivoBook 15",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "R540",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. A31N1519)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "X555",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. C21N1347)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "TUF Gaming FX503 / FX705",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. B41N1711)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+        ],
+      },
+
+      {
+        name: "Acer",
+
+        models: [
+          {
+            name: "Aspire 3 (A315)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. AP16M5J)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Aspire 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Aspire E15 (E5-531, E5-571)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie (réf. AL14A32)",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "Nitro 5 (AN515)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
                 price: 9.9,
               },
             ],
