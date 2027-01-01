@@ -61,6 +61,10 @@ export default function DevisPage() {
   // un prix à 0 dans data.ts veut dire « pas encore de prix » : on n'affiche pas de total
   const surDevis = selectedRepairs.some((r) => r.price === 0);
 
+  // prix de départ : le montant exact dépend du modèle
+  const aPartirDe = selectedRepairs.some((r) => r.from);
+  const prefixe = aPartirDe ? "À partir de " : "";
+
   useEffect(() => {
     if (!loading) {
       globalThis.gtag?.("event", "conversion", {
@@ -115,7 +119,11 @@ export default function DevisPage() {
               />
               <p>{repair.name}</p>
             </div>
-            <p>{repair.price === 0 ? "Sur devis" : `${repair.price.toFixed(2)} €`}</p>
+            <p>
+              {repair.price === 0
+                ? "Sur devis"
+                : `${repair.from ? "À partir de " : ""}${repair.price.toFixed(2)} €`}
+            </p>
           </div>
         ))}
 
@@ -150,7 +158,10 @@ export default function DevisPage() {
           <>
             <div className="flex justify-between font-bold">
               <p>Sous-total :</p>
-              <p>{subtotal.toFixed(2)} €</p>
+              <p>
+                {prefixe}
+                {subtotal.toFixed(2)} €
+              </p>
             </div>
 
             <div className="flex justify-between text-green-600 font-bold">
@@ -162,7 +173,10 @@ export default function DevisPage() {
 
             <div className="flex justify-between text-2xl font-bold">
               <p>Total :</p>
-              <p className="text-primary">{total.toFixed(2)} €</p>
+              <p className="text-primary">
+                {prefixe}
+                {total.toFixed(2)} €
+              </p>
             </div>
           </>
         )}
@@ -179,7 +193,8 @@ export default function DevisPage() {
               height={30}
             />
             <p className="text-green-600 font-semibold text-lg">
-              Grâce aux remises, vous économisez {bonus.toFixed(2)} € !
+              Grâce aux remises, vous économisez {aPartirDe ? "au moins " : ""}
+              {bonus.toFixed(2)} € !
             </p>
           </div>
         </div>

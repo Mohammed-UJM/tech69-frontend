@@ -6,6 +6,8 @@ export type Repair = {
   icon: string;
 
   price: number;
+
+  from?: boolean; // affiche « À partir de » devant le prix
 };
 
 export type Service = {
@@ -23881,13 +23883,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. WDX0R)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -23908,13 +23912,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. WDX0R)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -23935,13 +23941,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. WDX0R)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -23962,13 +23970,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. GJKNX)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -23989,13 +23999,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. F3YGT)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24050,13 +24062,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HS04)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24077,13 +24091,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. JC04)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24104,13 +24120,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HT03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24131,13 +24149,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HT03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24158,13 +24178,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HT03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24185,13 +24207,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HS04)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24212,13 +24236,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. JC04)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24239,13 +24265,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. HT03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24266,13 +24294,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. RI04)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24293,13 +24323,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. CS03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24320,13 +24352,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. SS03XL)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24354,13 +24388,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24381,13 +24417,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. L17M2PB3)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24408,13 +24446,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. L17C3P52)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24435,13 +24475,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. L17C3P52)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24462,13 +24504,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. L17L3P71)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24489,13 +24533,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. L18C3P71)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24523,13 +24569,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24550,13 +24598,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. A31N1519)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24577,13 +24627,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. C21N1347)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24604,13 +24656,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. B41N1711)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24638,13 +24692,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. AP16M5J)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24665,13 +24721,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24692,13 +24750,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie (réf. AL14A32)",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
@@ -24719,13 +24779,15 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 76.67,
+                from: true, // « à partir de » 69 € payés
               },
               {
                 id: "battery",
                 name: "Batterie",
                 icon: "/icons/battery.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 65.56,
+                from: true, // « à partir de » 59 € payés
               },
             ],
 
