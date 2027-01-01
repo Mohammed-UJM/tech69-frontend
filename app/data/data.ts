@@ -12276,6 +12276,12 @@ export const devices: DeviceType[] = [
                 price: 87.78,
               },
               {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 221.11,
+              },
+              {
                 id: "main-camera",
                 name: "Appareil photo arrière",
                 icon: "/icons/main-camera.png",
@@ -12374,6 +12380,12 @@ export const devices: DeviceType[] = [
                 name: "Batterie",
                 icon: "/icons/battery.png",
                 price: 87.78,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 198.89,
               },
               {
                 id: "main-camera",
@@ -12476,6 +12488,12 @@ export const devices: DeviceType[] = [
                 price: 87.78,
               },
               {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 198.89,
+              },
+              {
                 id: "main-camera",
                 name: "Appareil photo arrière",
                 icon: "/icons/main-camera.png",
@@ -12574,6 +12592,12 @@ export const devices: DeviceType[] = [
                 name: "Batterie",
                 icon: "/icons/battery.png",
                 price: 87.78,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 198.89,
               },
               {
                 id: "main-camera",
@@ -12676,6 +12700,12 @@ export const devices: DeviceType[] = [
                 price: 87.78,
               },
               {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 244.44,
+              },
+              {
                 id: "main-camera",
                 name: "Appareil photo arrière",
                 icon: "/icons/main-camera.png",
@@ -12776,6 +12806,12 @@ export const devices: DeviceType[] = [
                 price: 87.78,
               },
               {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 198.89,
+              },
+              {
                 id: "main-camera",
                 name: "Appareil photo arrière",
                 icon: "/icons/main-camera.png",
@@ -12874,6 +12910,12 @@ export const devices: DeviceType[] = [
                 name: "Batterie",
                 icon: "/icons/battery.png",
                 price: 87.78,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 198.89,
               },
               {
                 id: "main-camera",
