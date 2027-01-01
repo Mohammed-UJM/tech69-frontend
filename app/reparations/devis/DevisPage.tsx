@@ -58,6 +58,9 @@ export default function DevisPage() {
 
   const total = subtotal - bonus;
 
+  // un prix à 0 dans data.ts veut dire « pas encore de prix » : on n'affiche pas de total
+  const surDevis = selectedRepairs.some((r) => r.price === 0);
+
   useEffect(() => {
     if (!loading) {
       globalThis.gtag?.("event", "conversion", {
@@ -112,7 +115,7 @@ export default function DevisPage() {
               />
               <p>{repair.name}</p>
             </div>
-            <p>{repair.price.toFixed(2)} €</p>
+            <p>{repair.price === 0 ? "Sur devis" : `${repair.price.toFixed(2)} €`}</p>
           </div>
         ))}
 
@@ -138,38 +141,50 @@ export default function DevisPage() {
 
         <hr />
 
-        <div className="flex justify-between font-bold">
-          <p>Sous-total :</p>
-          <p>{subtotal.toFixed(2)} €</p>
-        </div>
+        {surDevis ? (
+          <div className="flex justify-between text-2xl font-bold">
+            <p>Total :</p>
+            <p className="text-primary">Sur devis</p>
+          </div>
+        ) : (
+          <>
+            <div className="flex justify-between font-bold">
+              <p>Sous-total :</p>
+              <p>{subtotal.toFixed(2)} €</p>
+            </div>
 
-        <div className="flex justify-between text-green-600 font-bold">
-          <p>Remise</p>
-          <p>-{bonus.toFixed(2)} €</p>
-        </div>
+            <div className="flex justify-between text-green-600 font-bold">
+              <p>Remise</p>
+              <p>-{bonus.toFixed(2)} €</p>
+            </div>
 
-        <hr />
+            <hr />
 
-        <div className="flex justify-between text-2xl font-bold">
-          <p>Total :</p>
-          <p className="text-primary">{total.toFixed(2)} €</p>
-        </div>
+            <div className="flex justify-between text-2xl font-bold">
+              <p>Total :</p>
+              <p className="text-primary">{total.toFixed(2)} €</p>
+            </div>
+          </>
+        )}
       </div>
 
       {/* Bonus avec icône animée */}
-      <div className="flex justify-center m-10 items-center">
-        <div className="flex items-center gap-3 animate-bounce">
-          <Image
-            src="/icons/congrat.png"
-            alt="Félicitations !"
-            width={30}
-            height={30}
-          />
-          <p className="text-green-600 font-semibold text-lg">
-            Grâce aux remises, vous économisez {bonus.toFixed(2)} € !
-          </p>
+      {!surDevis && (
+        <div className="flex justify-center m-10 items-center">
+          <div className="flex items-center gap-3 animate-bounce">
+            <Image
+              src="/icons/congrat.png"
+              alt="Félicitations !"
+              width={30}
+              height={30}
+            />
+            <p className="text-green-600 font-semibold text-lg">
+              Grâce aux remises, vous économisez {bonus.toFixed(2)} € !
+            </p>
+          </div>
         </div>
-      </div>
+      )}
+      {surDevis && <div className="m-10" />}
 
       {/* Encadré warning */}
       <div className="flex items-start gap-4 border border-dashed border-primary rounded p-6 max-w-2xl mb-10 mx-auto">

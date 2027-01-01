@@ -13842,7 +13842,9626 @@ export const devices: DeviceType[] = [
 
   {
     type: "Tablette",
-    brands: [],
+    brands: [
+      {
+        name: "Apple",
+
+        models: [
+          {
+            name: "iPad Pro 13 pouces (M5)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 888.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 221.11,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 pouces (M5)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 888.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 221.11,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 13 pouces (M4)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 944.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 221.11,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 200,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 pouces (M4)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 944.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 221.11,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 200,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (6e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 277.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 165.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (5e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 277.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 165.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (4e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 277.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 165.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (3e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 277.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 165.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (2e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 12.9 (1re génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 (4e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 (3e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 (2e génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 11 (1re génération)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 132.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 10.5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Pro 9.7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 110,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 87.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 13 pouces (M4)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 11 pouces (M4)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 254.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 13 pouces (M3)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 11 pouces (M3)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 254.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 13 pouces (M2)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 132.22,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 11 pouces (M2)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 254.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 210,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 210,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 210,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air 2",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad Air",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad (A16)",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 177.78,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 210,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 10",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 177.78,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 210,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 87.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 9",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 72.22,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 121.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 8",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 72.22,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 121.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 7",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 72.22,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 121.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 6",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 5",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 4",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 55.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 55.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 3",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 55.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 55.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad 2",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 55.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 55.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini (A17 Pro)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini 6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini 4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 98.89,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini 3",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 76.67,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini 2",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 76.67,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "iPad mini",
+
+            repairs: [
+              {
+                id: "glass",
+                name: "Vitre tactile",
+                icon: "/icons/screen.png",
+                price: 65.56,
+              },
+              {
+                id: "screen",
+                name: "Écran LCD",
+                icon: "/icons/screen.png",
+                price: 76.67,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 55.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+      {
+        name: "Samsung",
+
+        models: [
+          {
+            name: "Galaxy Tab S12 Ultra",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S12 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S11 Ultra",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S10 Ultra",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 365.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 110,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S10 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 98.89,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S10 FE Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S10 FE",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S10 Lite",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S9 Ultra",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 365.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 110,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S9 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 98.89,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S9",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 287.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S9 FE Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S9 FE",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S8 Ultra",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 365.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 110,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 143.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S8 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 98.89,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 87.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S7 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 98.89,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 110,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S7 FE",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 87.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 87.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S6 Lite",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 54.44,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 287.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 98.89,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S5e",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 98.89,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab S2",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 110,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 76.67,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 54.44,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A11 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A9 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A9",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A8 10.5 (2021)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A7 Lite",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A7 10.4 (2020)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 8.0 (2019)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 10.1 (2019)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 10.5 (2018)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 10.1 (2016)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 9.7 (2015)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab A 8.0 (2017)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab E 9.6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab 4 10.1",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab 3 10.1",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab Active5 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab Active5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab Active4 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Galaxy Tab Active3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 87.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 65.56,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 65.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+      {
+        name: "Lenovo",
+
+        models: [
+          {
+            name: "Tab P12",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab P11 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab P11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M10 Plus",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M10",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M9",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Tab M7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Yoga Tab 13",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Yoga Tab 11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+      {
+        name: "Xiaomi",
+
+        models: [
+          {
+            name: "Pad 8 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 7 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 6S Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 5 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad 2 Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad 2",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad Pro",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad SE 8.7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad SE",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Redmi Pad",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+      {
+        name: "Huawei",
+
+        models: [
+          {
+            name: "MatePad Pro 11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad 11.5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad 11",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad 10.4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad T10s",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad T10",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MatePad T8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MediaPad M6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MediaPad M5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MediaPad T5 10",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "MediaPad T3 10",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+      {
+        name: "Honor",
+
+        models: [
+          {
+            name: "Pad 9",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad 8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad X9",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad X8a",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+          {
+            name: "Pad X8",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              // { id: "sim-settings", name: "Paramètrage e-SIM", icon: "/icons/sim-settings.png", price: 22.22 },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              // { id: "location", name: "Dégéolocalisation", icon: "/icons/location.png", price: 22.22 },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+              // { id: "unlock", name: "Déblocage d'appareil", icon: "/icons/unlock.png", price: 50.9 }
+            ],
+          },
+        ],
+      },
+    ],
   },
 
   {
