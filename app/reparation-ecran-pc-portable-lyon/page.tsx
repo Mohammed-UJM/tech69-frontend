@@ -97,7 +97,7 @@ pose comprise. Prix annoncé avant l&apos;intervention.
 </div>
 
 <p className="bg-gray-100 text-center text-sm py-3 px-4 text-gray-800">
-<strong>4,8/5 sur 533 avis Google</strong> · 7 Grande Rue de Vaise,
+<strong>4,8/5 sur 537 avis Google</strong> · 7 Grande Rue de Vaise,
 69009 Lyon · Lun-Ven 9h-19h30 · Sam 10h-19h30 · Dimanche fermé
 </p>
 
