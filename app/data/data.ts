@@ -24908,7 +24908,7 @@ export const devices: DeviceType[] = [
                 id: "block-alimetation",
                 name: "Bloc d'Alimentation",
                 icon: "/icons/connector.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 98.89,
               },
               {
                 id: "ventilateur",
