@@ -56,3 +56,42 @@ select option:checked {
 html {
   scroll-behavior: smooth;
 }
+
+/* Bande d'avis qui défile sur la page d'accueil */
+@keyframes defile-avis {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.bande-avis {
+  display: flex;
+  width: max-content;
+  animation: defile-avis 60s linear infinite;
+}
+
+.bande-avis-inverse {
+  animation-direction: reverse;
+}
+
+.bande-avis:hover {
+  animation-play-state: paused;
+}
+
+/* sans animation : les avis passent à la ligne, une seule fois */
+@media (prefers-reduced-motion: reduce) {
+  .bande-avis {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    row-gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .bande-avis-copie {
+    display: none;
+  }
+}

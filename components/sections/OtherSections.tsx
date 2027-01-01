@@ -72,7 +72,7 @@ export default function HomeSections() {
           </div>
           <div className="p-6 rounded-xl border border-gray-200 shadow hover:shadow-lg transition">
             <h3 className="text-4xl font-bold text-primary mb-2">4,8/5</h3>
-            <p className="text-gray-600">530 avis Google</p>
+            <p className="text-gray-600">537 avis Google</p>
           </div>
           <div className="p-6 rounded-xl border border-gray-200 shadow hover:shadow-lg transition">
             <h3 className="text-4xl font-bold text-primary mb-2">99%</h3>

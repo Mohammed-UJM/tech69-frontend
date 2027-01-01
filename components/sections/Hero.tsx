@@ -36,7 +36,7 @@ export default function Hero() {
           Dimanche fermé
         </p>
         <p className="text-white font-semibold mt-2">
-          4,8/5 sur 530 avis Google
+          4,8/5 sur 537 avis Google
         </p>
       </div>
     </section>
