@@ -23469,6 +23469,370 @@ export const devices: DeviceType[] = [
 
     brands: [
       {
+        name: "Apple",
+
+        models: [
+          {
+            name: "MacBook Air 11 pouces (A1370, A1465)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 177.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces 2010-2017 (A1369, A1466)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 187.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces 2018-2020 Intel (A1932, A2179)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 254.44,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces M1 (A2337)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces M2 (A2681)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 365.56,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces M3 (A3113)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 387.78,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 13 pouces M4 et plus récent",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Air 15 pouces",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 443.33,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 13 pouces avant 2016",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 13 pouces 2016-2017 (A1706, A1708)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 13 pouces 2018-2020 (A1989, A2159, A2251, A2289)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 13 pouces M1 et M2 (A2338)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 14 pouces",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 15 pouces",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Pro 16 pouces",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook 12 pouces (A1534)",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+          {
+            name: "MacBook Neo",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Écran",
+                icon: "/icons/screen.png",
+                price: 0, // 0 = affiché « Sur devis »
+              },
+            ],
+
+            services: [
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 9.9,
+              },
+            ],
+          },
+        ],
+      },
+
+      {
         name: "Dell",
 
         models: [
