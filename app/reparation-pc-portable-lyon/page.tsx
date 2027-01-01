@@ -25,7 +25,7 @@ const pannes: [string, string][] = [
 const faq: [string, string][] = [
   [
     "Combien coûte la réparation d'un PC portable ?",
-    "Le prix dépend de la panne et du modèle : nous vous l'annonçons avant toute intervention, vous êtes libre de refuser. Pour un écran de PC portable, c'est à partir de 79 €, pose comprise.",
+    "Le prix dépend de la panne et du modèle : nous vous l'annonçons avant toute intervention, vous êtes libre de refuser. Pour un écran de PC portable, c'est à partir de 69 €, pose comprise.",
   ],
   [
     "Réparez-vous toutes les marques ?",
