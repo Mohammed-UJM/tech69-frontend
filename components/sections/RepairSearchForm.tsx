@@ -7,10 +7,11 @@ import { devices } from "@/app/data/data";
 
 type DeviceType = "Smartphone" | "Tablette" | "Ordinateur" | "Console de jeu";
 
-export default function RepairSearchForm() {
+// « appareil » fixe le type (ex. la page PC portable) : on ne demande plus que la marque et le modèle
+export default function RepairSearchForm({ appareil }: { appareil?: DeviceType }) {
   const router = useRouter();
 
-  const [device, setDevice] = useState<DeviceType | "">("");
+  const [device, setDevice] = useState<DeviceType | "">(appareil ?? "");
   const [brand, setBrand] = useState("");
   const [model, setModel] = useState("");
 
@@ -39,20 +40,22 @@ export default function RepairSearchForm() {
       id="repair-form"
       className="bg-white shadow-lg rounded p-4 max-w-7xl mx-auto -mt-10 relative z-10 border border-gray-100"
     >
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4 items-center">
+      <div className={`grid grid-cols-1 gap-4 items-center ${appareil ? "md:grid-cols-3" : "md:grid-cols-4"}`}>
         {/* APPAREIL */}
 
-        <SelectCustom
-          value={device}
-          onChange={(v) => {
-            setDevice(v as DeviceType);
-            setBrand("");
-            setModel("");
-          }}
-          options={devices.map((d) => d.type)}
-          placeholder="Quel appareil ?"
-          searchable={true}
-        />
+        {!appareil && (
+          <SelectCustom
+            value={device}
+            onChange={(v) => {
+              setDevice(v as DeviceType);
+              setBrand("");
+              setModel("");
+            }}
+            options={devices.map((d) => d.type)}
+            placeholder="Quel appareil ?"
+            searchable={true}
+          />
+        )}
 
         {/* MARQUE */}
 
@@ -98,7 +101,7 @@ export default function RepairSearchForm() {
             disabled:cursor-not-allowed
           "
         >
-          Commencer la réparation
+          {appareil ? "Obtenir mon devis" : "Commencer la réparation"}
         </button>
       </div>
     </div>

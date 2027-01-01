@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContactButtons from "@/components/ContactButtons";
+import RepairSearchForm from "@/components/sections/RepairSearchForm";
 
 const url = "https://www.tech-69.fr/reparation-pc-portable-lyon";
 
@@ -88,6 +89,10 @@ export default function ReparationPcPortableLyon() {
         </p>
         <ContactButtons page="reparation-pc-portable-lyon" />
       </header>
+
+      <div className="px-4">
+        <RepairSearchForm appareil="Ordinateur" />
+      </div>
 
       <p className="bg-gray-100 text-center text-sm py-3 px-4 text-gray-800">
         <strong>4,8/5 sur 535 avis Google</strong> · 7 Grande Rue de Vaise,
