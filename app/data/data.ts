@@ -23690,7 +23690,7 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 332.22,
               },
             ],
 
@@ -23711,7 +23711,7 @@ export const devices: DeviceType[] = [
                 id: "screen",
                 name: "Écran",
                 icon: "/icons/screen.png",
-                price: 0, // 0 = affiché « Sur devis »
+                price: 332.22,
               },
             ],
 
