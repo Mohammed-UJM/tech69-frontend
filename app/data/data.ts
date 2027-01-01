@@ -24872,6 +24872,13 @@ export const devices: DeviceType[] = [
                 icon: "/icons/connector.png",
                 price: 65.56,
               },
+              {
+                id: "carte-mere",
+                name: "Réparation carte mère",
+                icon: "/icons/repair.png",
+                price: 110,
+                from: true, // « à partir de » 99 € payés
+              },
             ],
             services: [],
           },
@@ -24927,6 +24934,13 @@ export const devices: DeviceType[] = [
                 name: "Patte Thermique",
                 icon: "/icons/connector.png",
                 price: 65.56,
+              },
+              {
+                id: "carte-mere",
+                name: "Réparation carte mère",
+                icon: "/icons/repair.png",
+                price: 110,
+                from: true, // « à partir de » 99 € payés
               },
             ],
             services: [],
