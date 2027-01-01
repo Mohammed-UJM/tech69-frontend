@@ -24851,7 +24851,8 @@ export const devices: DeviceType[] = [
                 id: "block-alimetation",
                 name: "Bloc d'Alimentation",
                 icon: "/icons/connector.png",
-                price: 98.89,
+                price: 165.56,
+                from: true, // « à partir de » 149 € payés
               },
               {
                 id: "ventilateur",
@@ -24902,6 +24903,12 @@ export const devices: DeviceType[] = [
                 name: "Connecteur de charge",
                 icon: "/icons/connector.png",
                 price: 122.22,
+              },
+              {
+                id: "block-alimetation",
+                name: "Bloc d'Alimentation",
+                icon: "/icons/connector.png",
+                price: 0, // 0 = affiché « Sur devis »
               },
               {
                 id: "ventilateur",
