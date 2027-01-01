@@ -12259,15 +12259,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 221.11,
+                price: 983.33,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 983.33,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 221.11,
               },
               {
                 id: "battery",
@@ -12359,15 +12359,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 221.11,
+                price: 983.33,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 983.33,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 221.11,
               },
               {
                 id: "battery",
@@ -12459,15 +12459,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 198.89,
+                price: 887.78,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 887.78,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 198.89,
               },
               {
                 id: "battery",
@@ -12559,15 +12559,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 198.89,
+                price: 832.22,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 832.22,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 198.89,
               },
               {
                 id: "battery",
@@ -12659,15 +12659,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 198.89,
+                price: 554.44,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 554.44,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 198.89,
               },
               {
                 id: "battery",
@@ -12759,15 +12759,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 198.89,
+                price: 365.56,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 365.56,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 198.89,
               },
               {
                 id: "battery",
@@ -12859,15 +12859,15 @@ export const devices: DeviceType[] = [
             repairs: [
               {
                 id: "screen",
-                name: "Façade avant",
+                name: "Écran principal (pliant)",
                 icon: "/icons/screen.png",
-                price: 198.89,
+                price: 665.56,
               },
               {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 665.56,
+                id: "screen-outer",
+                name: "Écran extérieur",
+                icon: "/icons/screen.png",
+                price: 198.89,
               },
               {
                 id: "battery",
