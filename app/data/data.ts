@@ -3719,1456 +3719,7 @@ export const devices: DeviceType[] = [
         ],
       },
       {
-        name: "Samsung Game Z",
-
-        models: [
-          {
-            name: "Fold 7",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 221.11,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 983.33,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold 6",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 221.11,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 983.33,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold 5",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 198.89,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 887.78,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold 4",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 198.89,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 832.22,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold 3",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 198.89,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 554.44,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold 2",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 198.89,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 365.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Fold",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 198.89,
-              },
-              {
-                id: "back",
-                name: "Façade arrière",
-                icon: "/icons/back.png",
-                price: 665.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 7 FE",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 443.33,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 143.33,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 143.33,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 7",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 332.22,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 143.33,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 65.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 6",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 432.22,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 132.22,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 65.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 5",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 554.44,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 132.22,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 65.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 4",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 498.89,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 132.22,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 65.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip 3",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 465.56,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 132.22,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 54.44,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-          {
-            name: "Flip",
-
-            repairs: [
-              {
-                id: "screen",
-                name: "Façade avant",
-                icon: "/icons/screen.png",
-                price: 387.78,
-              },
-              {
-                id: "back-top",
-                name: "Façade arrière haute",
-                icon: "/icons/back.png",
-                price: 122.22,
-              },
-              {
-                id: "back-bottom",
-                name: "Façade arrière basse",
-                icon: "/icons/back.png",
-                price: 65.56,
-              },
-              {
-                id: "battery",
-                name: "Batterie",
-                icon: "/icons/battery.png",
-                price: 87.78,
-              },
-              {
-                id: "main-camera",
-                name: "Appareil photo arrière",
-                icon: "/icons/main-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "front-camera",
-                name: "Appareil photo avant",
-                icon: "/icons/front-camera.png",
-                price: 87.78,
-              },
-              {
-                id: "connector",
-                name: "Connecteur de charge",
-                icon: "/icons/connector.png",
-                price: 76.67,
-              },
-              {
-                id: "speaker",
-                name: "Haut parleur",
-                icon: "/icons/speaker.png",
-                price: 54.44,
-              },
-              {
-                id: "sim",
-                name: "Tiroir carte SIM",
-                icon: "/icons/sim.png",
-                price: 11.11,
-              },
-              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
-            ],
-
-            services: [
-              {
-                id: "backup",
-                name: "Sauvegarde données",
-                icon: "/icons/backup.png",
-                price: 22.22,
-              },
-              {
-                id: "transfer",
-                name: "Transfert de données",
-                icon: "/icons/transfer.png",
-                price: 22.22,
-              },
-              {
-                id: "clean",
-                name: "Nettoyage complet",
-                icon: "/icons/clean.png",
-                price: 22.22,
-              },
-              {
-                id: "settings",
-                name: "Paramètrage appareil",
-                icon: "/icons/settings.png",
-                price: 22.22,
-              },
-              {
-                id: "cloud",
-                name: "Sauvegarde cloud",
-                icon: "/icons/cloud.png",
-                price: 22.22,
-              },
-              {
-                id: "update",
-                name: "Mise à jour système",
-                icon: "/icons/update.png",
-                price: 22.22,
-              },
-              {
-                id: "reset",
-                name: "Réinitialisation",
-                icon: "/icons/reset.png",
-                price: 22.22,
-              },
-            ],
-          },
-        ],
-      },
-
-      {
-        name: "Samsung Game S",
+        name: "Samsung Galaxy S",
 
         models: [
           {
@@ -8527,7 +7078,7 @@ export const devices: DeviceType[] = [
         ],
       },
       {
-        name: "Samsung Game A",
+        name: "Samsung Galaxy A",
 
         models: [
           {
@@ -13648,6 +12199,1455 @@ export const devices: DeviceType[] = [
                 icon: "/icons/sim.png",
                 price: 11.11,
               },
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+        ],
+      },
+
+      {
+        name: "Samsung Galaxy Z",
+
+        models: [
+          {
+            name: "Fold 7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 983.33,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold 6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 221.11,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 983.33,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 887.78,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold 4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 832.22,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold 3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 554.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold 2",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 365.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Fold",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 198.89,
+              },
+              {
+                id: "back",
+                name: "Façade arrière",
+                icon: "/icons/back.png",
+                price: 665.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 7 FE",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 443.33,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 143.33,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 143.33,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 7",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 332.22,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 143.33,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 6",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 432.22,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 132.22,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 5",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 554.44,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 132.22,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 4",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 498.89,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 132.22,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip 3",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 465.56,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 132.22,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 54.44,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
+            ],
+
+            services: [
+              {
+                id: "backup",
+                name: "Sauvegarde données",
+                icon: "/icons/backup.png",
+                price: 22.22,
+              },
+              {
+                id: "transfer",
+                name: "Transfert de données",
+                icon: "/icons/transfer.png",
+                price: 22.22,
+              },
+              {
+                id: "clean",
+                name: "Nettoyage complet",
+                icon: "/icons/clean.png",
+                price: 22.22,
+              },
+              {
+                id: "settings",
+                name: "Paramètrage appareil",
+                icon: "/icons/settings.png",
+                price: 22.22,
+              },
+              {
+                id: "cloud",
+                name: "Sauvegarde cloud",
+                icon: "/icons/cloud.png",
+                price: 22.22,
+              },
+              {
+                id: "update",
+                name: "Mise à jour système",
+                icon: "/icons/update.png",
+                price: 22.22,
+              },
+              {
+                id: "reset",
+                name: "Réinitialisation",
+                icon: "/icons/reset.png",
+                price: 22.22,
+              },
+            ],
+          },
+          {
+            name: "Flip",
+
+            repairs: [
+              {
+                id: "screen",
+                name: "Façade avant",
+                icon: "/icons/screen.png",
+                price: 387.78,
+              },
+              {
+                id: "back-top",
+                name: "Façade arrière haute",
+                icon: "/icons/back.png",
+                price: 122.22,
+              },
+              {
+                id: "back-bottom",
+                name: "Façade arrière basse",
+                icon: "/icons/back.png",
+                price: 65.56,
+              },
+              {
+                id: "battery",
+                name: "Batterie",
+                icon: "/icons/battery.png",
+                price: 87.78,
+              },
+              {
+                id: "main-camera",
+                name: "Appareil photo arrière",
+                icon: "/icons/main-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "front-camera",
+                name: "Appareil photo avant",
+                icon: "/icons/front-camera.png",
+                price: 87.78,
+              },
+              {
+                id: "connector",
+                name: "Connecteur de charge",
+                icon: "/icons/connector.png",
+                price: 76.67,
+              },
+              {
+                id: "speaker",
+                name: "Haut parleur",
+                icon: "/icons/speaker.png",
+                price: 54.44,
+              },
+              {
+                id: "sim",
+                name: "Tiroir carte SIM",
+                icon: "/icons/sim.png",
+                price: 11.11,
+              },
+              // { id: "other", name: "Autres pannes", icon: "/icons/other.png", price: 79.9 }
             ],
 
             services: [
